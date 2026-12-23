@@ -1,4 +1,4 @@
-<h1 align="center">Joi Loomer</h1>
+<h1 align="center">Dream Loomer</h1>
 
 <p align="center">
   Solo indie game & local-first AI developer · Founder of <a href="https://loomergames.com">Loomer Games</a> · <a href="https://x.com/Dr3amLoom3r">@Dr3amLoom3r</a>
